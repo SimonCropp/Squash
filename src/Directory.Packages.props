@@ -11,7 +11,7 @@
     <PackageVersion Include="Microsoft.ILVerification" Version="11.0.1" />
     <!-- The bundled linker. Its major must equal ILLinkMajor in Directory.Build.props. -->
     <PackageVersion Include="Microsoft.NET.ILLink.Tasks" Version="11.0.1" />
-    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="Polyfill" Version="12.0.0" />
     <PackageVersion Include="ProjectDefaults" Version="1.0.194" />
     <PackageVersion Include="TUnit" Version="1.90.6" />
