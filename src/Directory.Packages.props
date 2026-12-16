@@ -5,7 +5,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="DiffEngine" Version="21.2.3" />
-    <PackageVersion Include="MarkdownSnippets.MsBuild" Version="30.0.1" />
+    <PackageVersion Include="MarkdownSnippets.MsBuild" Version="31.0.0" />
     <PackageVersion Include="Microsoft.Build.Framework" Version="18.13.1" />
     <PackageVersion Include="Microsoft.Build.Utilities.Core" Version="18.13.1" />
     <PackageVersion Include="Microsoft.ILVerification" Version="11.0.1" />
